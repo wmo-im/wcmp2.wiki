@@ -48,6 +48,11 @@ OGC API - Features
 
 # Development workflow
 
+There exist numerous toolkits for working with JSON Schema and YAML in a variety of
+programming languages.  Given the significant use of [Python](https://python.org) in
+WMO projects, we will use Python tools to help demonstrate JSON Schema management for
+WCMP 2.0.
+
 ## Tools
 
 ## Workflow
