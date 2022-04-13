@@ -38,12 +38,15 @@ authored as YAML.  This is typical in OpenAPI document definitions and associate
 tooling (i.e. Swagger).  Creating JSON Schema documents as YAML provides an easier
 management workflow, as well as the ability to serialize YAML to JSON for official
 publications of JSON Schemas as required.  Organizations may also choose to simply
-publish the JSON Schema as YAML.  For example, the [OGC API](https://ogcapi.ogc.org)
-activities manage and publish their schemas as YAML:
+publish the JSON Schema as YAML (i.e. this is common practice in [OGC API](https://ogcapi.ogc.org) specifications).
 
-OGC API - Features
-- published schemas: http://schemas.opengis.net/ogcapi/features/part1/1.0/openapi/schemas
-- working area: https://github.com/opengeospatial/ogcapi-features/tree/master/core/openapi/schemas
+# Schema examples
+## Standards
+- OGC API - Features schemas: https://github.com/opengeospatial/ogcapi-features/tree/master/core/openapi/schemas
+- OGC API - Records schemas: https://github.com/opengeospatial/ogcapi-records/tree/master/core/openapi/schemas
+## Software
+- pygeometa schemas: https://github.com/geopython/pygeometa/blob/master/pygeometa/schemas/mcf/core.yml
+
 
 # Development workflow
 
