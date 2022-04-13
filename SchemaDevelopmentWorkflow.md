@@ -42,7 +42,7 @@ publish the JSON Schema as YAML.  For example, the [OGC API](https://ogcapi.ogc.
 activities manage and publish their schemas as YAML:
 
 OGC API - Features
-- published schemas: http://schemas.opengis.net/ogcapi/features/part1/1.0/openapi/schemas/
+- published schemas: http://schemas.opengis.net/ogcapi/features/part1/1.0/openapi/schemas
 - working area: https://github.com/opengeospatial/ogcapi-features/tree/master/core/openapi/schemas
 
 # Development workflow
