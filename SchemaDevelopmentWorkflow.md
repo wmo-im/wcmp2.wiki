@@ -64,10 +64,21 @@ The following tools need to be installed before setting up a validation environm
 ## Installation
 
 ```bash
-# install fork of python jsonschema with local fix to support remote YAML references
+## install dependencies
+# install fork of python-jsonschema with local fix to support remote YAML references
 # ref: https://github.com/python-jsonschema/jsonschema/pull/754
 pip install https://github.com/tomkralidis/jsonschema/archive/ref-yaml.zip
+
+# install YAML
 pip install pyyaml
+
+# git clone the wcmp2 GitHub repository
+git clone https://github.com/wmo-im/wcmp2.git
 ```
 
 ## Workflow
+
+```bash
+# validate an instance document against the schema
+python3 tools/validate.py /path/to/sample/wcmp-file.json schema/wcmpRecordGeoJSON.yaml
+```
