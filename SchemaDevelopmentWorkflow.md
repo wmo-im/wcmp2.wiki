@@ -45,14 +45,28 @@ OGC API - Features
 - published schemas: http://schemas.opengis.net/ogcapi/features/part1/1.0/openapi/schemas/
 - working area: https://github.com/opengeospatial/ogcapi-features/tree/master/core/openapi/schemas
 
-
 # Development workflow
 
 There exist numerous toolkits for working with JSON Schema and YAML in a variety of
-programming languages.  Given the significant use of [Python](https://python.org) in
+programming languages.  Contributors are free to use tools of their choice/preference,
+however given the significant use of [Python](https://python.org) in
 WMO projects, we will use Python tools to help demonstrate JSON Schema management for
 WCMP 2.0.
 
 ## Tools
+
+The following tools need to be installed before setting up a validation environment:
+
+- [Git](https://git-scm.com)
+- [Python](https://python.org)
+- [pip](https://pip.pypa.io)
+
+## Installation
+
+```bash
+# install fork of python jsonschema with local fix to support remote YAML references
+# ref: https://github.com/python-jsonschema/jsonschema/pull/754
+pip install https://github.com/tomkralidis/python-jsonschema/archive/yaml-ref.zip
+```
 
 ## Workflow
