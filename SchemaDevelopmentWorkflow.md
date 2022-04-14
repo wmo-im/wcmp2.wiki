@@ -24,13 +24,16 @@ YAML is typically easier to author (less verbose/quoting/brackets), for example:
 JSON example:
 ```json
 {
-    "foo": "bar"
+    "data": {
+        "foo": "bar"
+    }
 }
 ```
 
 YAML example:
 ```yaml
-foo: bar
+data:
+    foo: bar
 ```
 
 Given that YAML is typically easier to author, there exist many JSON schema documents
