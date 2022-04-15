@@ -88,3 +88,7 @@ git clone https://github.com/wmo-im/wcmp2.git
 # validate an instance document against the schema
 python3 tools/validate.py /path/to/sample/wcmp-file.json schema/wcmpRecordGeoJSON.yaml
 ```
+
+## Other tools
+
+- [Stoplight Studio](https://stoplight.io/studio) (free and open source): a full GUI environment (web-based on desktop) for designing schemas, models and APIs (JSON/YAML/OpenAPI).
