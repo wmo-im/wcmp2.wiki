@@ -72,8 +72,9 @@ The following tools need to be installed before setting up a validation environm
 ```bash
 ## install dependencies
 # install fork of python-jsonschema with local fix to support remote YAML references
-# ref: https://github.com/python-jsonschema/jsonschema/pull/754
-pip install https://github.com/tomkralidis/jsonschema/archive/ref-yaml.zip
+git clone https://github.com/tomkralidis/jsonschema.git -b yaml-ref
+cd jsonschema/
+pip install .  # <- yes that’s a period
 
 # install YAML
 pip install pyyaml
