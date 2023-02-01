@@ -88,4 +88,4 @@ python3 tools/validate.py /path/to/sample/wcmp-file.json wcmp2-bundled.json
 
 ## Other tools
 
-- [Stoplight Studio](https://stoplight.io/studio) (free and open source): a full GUI environment (web-based on desktop) for designing schemas, models and APIs (JSON/YAML/OpenAPI).
+- [Stoplight Studio](https://stoplight.io/studio) (free and open source): a full GUI environment (web-based or desktop) for designing schemas, models and APIs (JSON/YAML/OpenAPI).
