@@ -15,7 +15,7 @@ section provides examples and guides on becoming more familiar with JSON Schema.
 
 ## YAML
 
-[YAML](https://yaml.org) YAML is a superset of JSON and, when decoded, has similar
+[YAML](https://yaml.org) is a superset of JSON and, when decoded, has similar
 representations as JSON.  For example, in Python, parsing YAML or JSON results in
 a Python native dictionary data type.
 
@@ -56,8 +56,11 @@ publish the JSON Schema as YAML (i.e. this is common practice in [OGC API](https
 There exist numerous toolkits for working with JSON Schema and YAML in a variety of
 programming languages.  Contributors are free to use tools of their choice/preference,
 however given the significant use of [Python](https://python.org) in
-WMO projects, we will use Python tools to help demonstrate JSON Schema management for
-WCMP 2.0.
+WMO projects; we will use Python tools to help demonstrate JSON Schema management for
+WCMP2.
+
+WCMP2 schemas are managed in YAML, and bundled JSON Schema are generated to the main
+branch of this repository.
 
 ## Tools
 
