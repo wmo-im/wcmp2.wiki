@@ -1,6 +1,6 @@
 # Overview
 
-This page provides details on authoring and managing WCMP 2.0 schemas.
+This page provides details on authoring and managing WCMP2 schemas.
 
 # JSON Schema
 
@@ -72,12 +72,8 @@ The following tools need to be installed before setting up a validation environm
 ```bash
 ## install dependencies
 # install fork of python-jsonschema with local fix to support remote YAML references
-git clone https://github.com/tomkralidis/jsonschema.git -b yaml-ref
-cd jsonschema/
-pip install .  # <- yes that’s a period
+pip install jsonschema
 
-# install YAML
-pip install pyyaml
 
 # git clone the wcmp2 GitHub repository
 git clone https://github.com/wmo-im/wcmp2.git
@@ -87,7 +83,7 @@ git clone https://github.com/wmo-im/wcmp2.git
 
 ```bash
 # validate an instance document against the schema
-python3 tools/validate.py /path/to/sample/wcmp-file.json schema/wcmpRecordGeoJSON.yaml
+python3 tools/validate.py /path/to/sample/wcmp-file.json wcmp2-bundled.json
 ```
 
 ## Other tools
