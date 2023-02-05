@@ -75,7 +75,7 @@ The following tools are required before setting up a validation environment:
 
 ```bash
 ## install dependencies
-pip3 install jsonschema
+pip3 install check-jsonschema
 ```
 
 ### Workflow
