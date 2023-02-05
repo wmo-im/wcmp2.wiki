@@ -53,42 +53,34 @@ publish the JSON Schema as YAML (i.e. this is common practice in [OGC API](https
 
 # Development workflow
 
+[Stoplight Studio](https://stoplight.io/studio) (free and open source) is a full GUI environment (web-based or desktop) for designing schemas, models and APIs (JSON/YAML/OpenAPI).  WCMP2 schema bundles are generated using Stoplight Studuio.
+
+WCMP2 schemas are managed in YAML, and bundled JSON Schema are generated to the main
+branch of this repository in `wcmp2-bundled.json`.
+
+
+## WCMP2 validation tools
+
 There exist numerous toolkits for working with JSON Schema and YAML in a variety of
 programming languages.  Contributors are free to use tools of their choice/preference,
 however given the significant use of [Python](https://python.org) in
-WMO projects; we will use Python tools to help demonstrate JSON Schema management for
-WCMP2.
+WMO projects, we will use Python tools to help demonstrate WCMP2 validation.
 
-WCMP2 schemas are managed in YAML, and bundled JSON Schema are generated to the main
-branch of this repository.
+The following tools are required before setting up a validation environment:
 
-## Tools
-
-The following tools need to be installed before setting up a validation environment:
-
-- [Git](https://git-scm.com)
 - [Python](https://python.org)
 - [pip](https://pip.pypa.io)
 
-## Installation
+### Installation
 
 ```bash
 ## install dependencies
-# install fork of python-jsonschema with local fix to support remote YAML references
-pip install jsonschema
-
-
-# git clone the wcmp2 GitHub repository
-git clone https://github.com/wmo-im/wcmp2.git
+pip3 install jsonschema
 ```
 
-## Workflow
+### Workflow
 
 ```bash
 # validate an instance document against the schema
-python3 tools/validate.py /path/to/sample/wcmp-file.json wcmp2-bundled.json
+check-jsonschema --schemafile wcmp2-bundled.json /path/to/sample/wcmp-file.json
 ```
-
-## Other tools
-
-- [Stoplight Studio](https://stoplight.io/studio) (free and open source): a full GUI environment (web-based or desktop) for designing schemas, models and APIs (JSON/YAML/OpenAPI).
