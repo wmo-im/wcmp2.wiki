@@ -22,7 +22,7 @@ The following steps are taken when creating a WCMP2 release:
 2. Create release branch
 - `git branch x.y.z-STAGE-YYYY-MM-DD-branch`
   - at this point, the branch is ready for WMO Secretariat updates
-3. Add any WMO updates
+3. Apply any WMO updates
 - ensure you are working in the release branch (i.e. `x.y.z-STAGE-YYYY-MM-DD`)
   ```bash
   git commit -am 'WMO Secretariat updates'
@@ -66,5 +66,6 @@ zip -r wcmp-x.y.zip x.y
 - Click 'Publish release'
 - Send WMO Secretariat a link to the release
 - deploy release on schemas.wmo.int server
+  - copy zipfile to server
   - cd to directory corresponding to https://schemas/wmo.int/wcmp
   - run `unzip wcmp-x.y.zip`
