@@ -53,10 +53,10 @@ publish the JSON Schema as YAML (i.e. this is common practice in [OGC API](https
 
 # Development workflow
 
-[Stoplight Studio](https://stoplight.io/studio) (free and open source) is a full GUI environment (web-based or desktop) for designing schemas, models and APIs (JSON/YAML/OpenAPI).  WCMP2 schema bundles are generated using Stoplight Studuio.
+[Stoplight Studio](https://stoplight.io/studio) (free and open source) is a full GUI environment (web-based or desktop) for designing schemas, models and APIs (JSON/YAML/OpenAPI).  WCMP2 schema bundles are generated using Stoplight Studio.
 
 WCMP2 schemas are managed in YAML, and bundled JSON Schema are generated to the main
-branch of this repository in `wcmp2-bundled.json`.
+branch of this repository in `schemas/wcmp2-bundled.json`.
 
 
 ## WCMP2 validation tools
@@ -82,5 +82,5 @@ pip3 install check-jsonschema
 
 ```bash
 # validate an instance document against the schema
-check-jsonschema --schemafile wcmp2-bundled.json /path/to/sample/wcmp-file.json
+check-jsonschema --schemafile schemas/wcmp2-bundled.json /path/to/sample/wcmp-file.json
 ```
