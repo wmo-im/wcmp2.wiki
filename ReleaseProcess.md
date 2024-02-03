@@ -34,3 +34,37 @@ The following steps are taken when creating a WCMP2 release:
   git tag -a x.y.z-STAGE-YYYY-MM-DD -m 'tagging release x.y.z-STAGE-YYYY-MM-DD'
   git push --tags
   ```
+
+4. Create release zip
+```bash
+# build specification documents
+cd standard
+make pdf
+cd ../kpi
+make pdf
+cd ..
+# setup release
+mkdir -p release/x.y
+cd release/x.y
+mkdir examples kpi schemas standard
+cd ../..
+cp examples/* release/x.y/examples
+cp schemas/wcmp2-bundled.json release/x.y/schemas/wcmp-x.y.json
+cp standard/wcmp2.pdf release/x.y/standard/wcmp-x.y.pdf
+cp kpi/wcmp2-kpi.pdf release/x.y/kpi/wcmp-kpi-x.y.pdf
+cd release
+zip -r wcmp-x.y.zip x.y
+```
+
+5. Create a release on GitHub.
+
+- Go to https://github.com/wmo-im/wcmp2/releases
+- Click 'Draft a new release'
+- Under 'Tag Version' add the relevant release tag (x.y.z)
+- Release title should be `x.y.z`
+- TODO: add release description
+- Click 'Publish release'
+- Send WMO Secretariat a link to the release
+- deploy release on schemas.wmo.int server
+  - cd to directory corresponding to https://schemas/wmo.int/wcmp
+  - run `unzip wcmp-x.y.zip`
