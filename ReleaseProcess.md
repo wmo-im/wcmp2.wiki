@@ -67,5 +67,5 @@ zip -r wcmp-x.y.zip x.y
 - Send WMO Secretariat a link to the release
 - deploy release on schemas.wmo.int server
   - copy zipfile to server
-  - cd to directory corresponding to https://schemas/wmo.int/wcmp
+  - cd to directory corresponding to https://schemas.wmo.int/wcmp
   - run `unzip wcmp-x.y.zip`
