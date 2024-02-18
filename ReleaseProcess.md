@@ -5,10 +5,7 @@
 The WCMP2 is managed in GitHub as a working area upstream of the WMO publication process.
 ## Release version convention
 
-The convention used is `x.y.z-STAGE-YYYY-MM-DD`, where:
-- `x.y.z` is the version (e.g. `2.0.0`)
-- `STAGE` is the stage of the document (`DRAFT`, `FINAL`)
-- `YYYY-MM-DD` is the year month date of the release
+The convention used is `x.y.z`, where `x.y.z` is the version (e.g. `2.0.0`)
 
 ## Steps
 
@@ -18,20 +15,11 @@ The following steps are taken when creating a WCMP2 release:
 - Edit `standard/index.adoc`
   - update the `:version:` tag/marker
 - Commit to `main` branch
-  - `git commit -m 'update release version x.y.z-STAGE-YYYY-MM-DD' standard/index.adoc`
-2. Create release branch
-- `git branch x.y.z-STAGE-YYYY-MM-DD-branch`
-  - at this point, the branch is ready for WMO Secretariat updates
-3. Apply any WMO updates
-- ensure you are working in the release branch (i.e. `x.y.z-STAGE-YYYY-MM-DD`)
+  - `git commit -m 'update release version x.y.z' standard/index.adoc`
+2. Create release tag
+- ensure you are working in the release branch (i.e. `x.y.z`)
   ```bash
-  git commit -am 'WMO Secretariat updates'
-  git push origin x.y.z-STAGE-YYYY-MM-DD-branch
-  ```
-3. Create release tag
-- ensure you are working in the release branch (i.e. `x.y.z-STAGE-YYYY-MM-DD`)
-  ```bash
-  git tag -a x.y.z-STAGE-YYYY-MM-DD -m 'tagging release x.y.z-STAGE-YYYY-MM-DD'
+  git tag -a x.y.z -m 'tagging release x.y.z'
   git push --tags
   ```
 
@@ -44,16 +32,16 @@ cd ../kpi
 make pdf
 cd ..
 # setup release
-mkdir -p release/x.y
-cd release/x.y
+mkdir -p release/x.y.z
+cd release/x.y.z
 mkdir examples kpi schemas standard
 cd ../..
-cp examples/* release/x.y/examples
-cp schemas/wcmp2-bundled.json release/x.y/schemas/wcmp-x.y.json
-cp standard/wcmp2.pdf release/x.y/standard/wcmp-x.y.pdf
-cp kpi/wcmp2-kpi.pdf release/x.y/kpi/wcmp-kpi-x.y.pdf
+cp examples/* release/x.y.z/examples
+cp schemas/wcmp2-bundled.json release/x.y.z/schemas/wcmp-x.y.z.json
+cp standard/wcmp2.pdf release/x.y/standard/wcmp-x.y.z.pdf
+cp kpi/wcmp2-kpi.pdf release/x.y/kpi/wcmp-kpi-x.y.z.pdf
 cd release
-zip -r wcmp-x.y.zip x.y
+zip -r wcmp-x.y.z.zip x.y.z
 ```
 
 5. Create a release on GitHub.
@@ -68,4 +56,4 @@ zip -r wcmp-x.y.zip x.y
 - deploy release on schemas.wmo.int server
   - copy zipfile to server
   - cd to directory corresponding to https://schemas.wmo.int/wcmp
-  - run `unzip wcmp-x.y.zip`
+  - run `unzip wcmp-x.y.z.zip`
