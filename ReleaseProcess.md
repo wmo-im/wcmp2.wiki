@@ -14,8 +14,12 @@ The following steps are taken when creating a WCMP2 release:
 1. Update release version in `main` branch
 - Edit `standard/index.adoc`
   - update the `:version:` tag/marker
+- Edit `kpi/index.adoc`
+  - update the `:version:` tag/marker
+- Edit `schemas/wis2-notification-message-bundled.json`
+  - update the `$id` property
 - Commit to `main` branch
-  - `git commit -m 'update release version x.y.z' standard/index.adoc`
+  - `git commit -m 'update release version x.y.z' standard/index.adoc kpi/index.adoc schemas/wcmp2-bundled.json`
 2. Create release tag
 - ensure you are working in the release branch (i.e. `x.y.z`)
   ```bash
@@ -38,8 +42,8 @@ mkdir examples kpi schemas standard
 cd ../..
 cp examples/* release/x.y.z/examples
 cp schemas/wcmp2-bundled.json release/x.y.z/schemas/wcmp-x.y.z.json
-cp standard/wcmp2.pdf release/x.y/standard/wcmp-x.y.z.pdf
-cp kpi/wcmp2-kpi.pdf release/x.y/kpi/wcmp-kpi-x.y.z.pdf
+cp standard/wcmp2.pdf release/x.y.z/standard/wcmp-x.y.z.pdf
+cp kpi/wcmp2-kpi.pdf release/x.y.z/kpi/wcmp-kpi-x.y.z.pdf
 cd release
 zip -r wcmp-x.y.z.zip x.y.z
 ```
