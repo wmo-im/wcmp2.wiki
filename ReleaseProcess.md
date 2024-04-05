@@ -26,6 +26,24 @@ The following steps are taken when creating a WCMP2 release:
   git tag -a x.y.z -m 'tagging release x.y.z'
   git push --tags
   ```
+3. Create `README.txt`
+
+Create the following file in `/tmp/README.txt`:
+
+```
+This directory contains the following artifacts for the WMO Core Metadata Profile (WCMP), version x.y.z (draft):
+
+- examples: Informative examples of WCMP records
+- kpis: Informative key performance indicators to evaluate WCMP records
+- schemas: Normative JSON Schema for validating WCMP records
+- standard: Draft PDF copy of the standard with Abstract Test Suite (ATS)
+- wcmp-x.y.z.zip: Zip file of the above artifacts 
+
+The official standard will be published in the Manual on the WMO Information System (WMO-No. 1060), Volume II, Appendix F. 
+[https://library.wmo.int/idurl/4/68731]. 
+
+The official codelists will be published at https://codes.wmo.int/wis/.
+```
 
 4. Create release zip
 ```bash
@@ -43,6 +61,7 @@ cd ../..
 cp examples/* release/x.y.z/examples
 cp schemas/wcmp2-bundled.json release/x.y.z/schemas/wcmp-x.y.z.json
 cp standard/wcmp2.pdf release/x.y.z/standard/wcmp-x.y.z.pdf
+mv /tmp/README.txt release/x.y.z
 cp kpi/wcmp2-kpi.pdf release/x.y.z/kpi/wcmp-kpi-x.y.z.pdf
 cd release
 zip -r wcmp-x.y.z.zip x.y.z
