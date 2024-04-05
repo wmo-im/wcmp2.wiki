@@ -37,7 +37,7 @@ This directory contains the following artifacts for the WMO Core Metadata Profil
 - kpis: Informative key performance indicators to evaluate WCMP records
 - schemas: Normative JSON Schema for validating WCMP records
 - standard: Draft PDF copy of the standard with Abstract Test Suite (ATS)
-- wcmp-x.y.z.zip: Zip file of the above artifacts 
+- Zip file of the above artifacts 
 
 The official standard will be published in the Manual on the WMO Information System (WMO-No. 1060), Volume II, Appendix F. 
 [https://library.wmo.int/idurl/4/68731]. 
