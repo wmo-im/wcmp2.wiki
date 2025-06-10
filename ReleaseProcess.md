@@ -14,7 +14,7 @@ The following steps are taken when creating a WCMP2 release:
 1. Update release version in `main` branch
 - Edit `standard/index.adoc`
   - update the `:version:` tag/marker
-  - upodate the `:copyright:` tag/marker (i.e. 2024-2025, 2024-2026, etc.)
+  - update the `:copyright:` tag/marker (i.e. 2024-2025, 2024-2026, etc.)
 - Edit `kpi/index.adoc`
   - update the `:version:` tag/marker
 - Edit `schemas/wcmp2-bundled.json`
