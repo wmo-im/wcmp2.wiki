@@ -50,7 +50,12 @@ cd release
 zip -r wcmp-x.y.z.zip x.y.z
 ```
 
-4. Create a release on GitHub.
+4. Deploy release on schemas.wmo.int server
+  - copy zipfile to server
+  - cd to directory corresponding to https://schemas.wmo.int/wcmp
+  - run `unzip wcmp-x.y.z.zip`
+
+5. Create a release on GitHub.
 
 - Go to https://github.com/wmo-im/wcmp2/releases
 - Click 'Draft a new release'
@@ -62,7 +67,3 @@ zip -r wcmp-x.y.z.zip x.y.z
 - Click 'Publish release'
 - Send WMO Secretariat a link to the release
 
-5. Deploy release on schemas.wmo.int server
-  - copy zipfile to server
-  - cd to directory corresponding to https://schemas.wmo.int/wcmp
-  - run `unzip wcmp-x.y.z.zip`
