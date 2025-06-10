@@ -56,10 +56,13 @@ zip -r wcmp-x.y.z.zip x.y.z
 - Click 'Draft a new release'
 - Under 'Tag Version' add the relevant release tag (x.y.z)
 - Release title should be `x.y.z`
-- TODO: add release description
+- upload zipfile created in Step 3
+- add release description
+  - click 'Generate release notes' comparing to previous release
 - Click 'Publish release'
 - Send WMO Secretariat a link to the release
-- deploy release on schemas.wmo.int server
+
+5. Deploy release on schemas.wmo.int server
   - copy zipfile to server
   - cd to directory corresponding to https://schemas.wmo.int/wcmp
   - run `unzip wcmp-x.y.z.zip`
