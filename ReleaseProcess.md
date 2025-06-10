@@ -14,38 +14,22 @@ The following steps are taken when creating a WCMP2 release:
 1. Update release version in `main` branch
 - Edit `standard/index.adoc`
   - update the `:version:` tag/marker
+  - upodate the `:copyright:` tag/marker (i.e. 2024-2025, 2024-2026, etc.)
 - Edit `kpi/index.adoc`
   - update the `:version:` tag/marker
-- Edit `schemas/wis2-notification-message-bundled.json`
+- Edit `schemas/wcmp2-bundled.json`
   - update the `$id` property
 - Commit to `main` branch
   - `git commit -m 'update release version x.y.z' standard/index.adoc kpi/index.adoc schemas/wcmp2-bundled.json`
+
 2. Create release tag
 - ensure you are working in the release branch (i.e. `x.y.z`)
   ```bash
   git tag -a x.y.z -m 'tagging release x.y.z'
   git push --tags
   ```
-3. Create `README.txt`
 
-Create the following file in `/tmp/README.txt`:
-
-```
-This directory contains the following artifacts for the WMO Core Metadata Profile (WCMP), version x.y.z (draft):
-
-- examples: Informative examples of WCMP records
-- kpis: Informative key performance indicators to evaluate WCMP records
-- schemas: Normative JSON Schema for validating WCMP records
-- standard: Draft PDF copy of the standard with Abstract Test Suite (ATS)
-- Zip file of the above artifacts 
-
-The official standard will be published in the Manual on the WMO Information System (WMO-No. 1060), Volume II, Appendix F. 
-[https://library.wmo.int/idurl/4/68731]. 
-
-The official codelists will be published at https://codes.wmo.int/wis/.
-```
-
-4. Create release zip
+3. Create release zip
 ```bash
 # build specification documents
 cd standard
@@ -67,7 +51,7 @@ cd release
 zip -r wcmp-x.y.z.zip x.y.z
 ```
 
-5. Create a release on GitHub.
+4. Create a release on GitHub.
 
 - Go to https://github.com/wmo-im/wcmp2/releases
 - Click 'Draft a new release'
