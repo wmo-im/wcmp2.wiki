@@ -23,7 +23,6 @@ The following steps are taken when creating a WCMP2 release:
   - `git commit -m 'update release version x.y.z' standard/index.adoc kpi/index.adoc schemas/wcmp2-bundled.json`
 
 2. Create release tag
-- ensure you are working in the release branch (i.e. `x.y.z`)
   ```bash
   git tag -a x.y.z -m 'tagging release x.y.z'
   git push --tags
