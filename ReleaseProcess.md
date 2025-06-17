@@ -17,6 +17,7 @@ The following steps are taken when creating a WCMP2 release:
   - update the `:copyright:` tag/marker (i.e. 2024-2025, 2024-2026, etc.)
 - Edit `kpi/index.adoc`
   - update the `:version:` tag/marker
+  - update the `:copyright:` tag/marker (i.e. 2024-2025, 2024-2026, etc.)
 - Edit `schemas/wcmp2-bundled.json`
   - update the `$id` property
 - Commit to `main` branch
@@ -42,9 +43,8 @@ cd release/x.y.z
 mkdir examples kpi schemas standard
 cd ../..
 cp examples/* release/x.y.z/examples
-cp schemas/wcmp2-bundled.json release/x.y.z/schemas/wcmp-x.y.z.json
+cp schemas/wcmp2-bundled.json release/x.y.z/schemas/wcmp2-bundled.json
 cp standard/wcmp2.pdf release/x.y.z/standard/wcmp-x.y.z.pdf
-mv /tmp/README.txt release/x.y.z
 cp kpi/wcmp2-kpi.pdf release/x.y.z/kpi/wcmp-kpi-x.y.z.pdf
 cd release
 zip -r wcmp-x.y.z.zip x.y.z
